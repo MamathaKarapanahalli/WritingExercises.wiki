@@ -10,11 +10,15 @@
 
 ### ii. Type the cost of the first item. 
 
+![Calculator Input](https://github.com/MamathaKarapanahalli/WritingExercises/blob/main/calculator.jpg)
+
 ### iii. Tap the Add(+) symbol. 
 
 ### iv. Repeat steps i, ii, iii till the end of the item list. 
 
 4. ## Check the total bill amount. 
+
+![Calculator Result](https://github.com/MamathaKarapanahalli/WritingExercises/blob/main/calculator1.jpg)
 
 * ### The total bill amount to be paid is displayed on the screen. 
 
