@@ -2,7 +2,7 @@
 
 1. ## Create a list of the food you ordered.
 
-2. ## Write the cost across each item. 
+2. ## Write its cost across each item. 
 
 3. ## Calculate the total bill amount. 
 
@@ -18,7 +18,7 @@
 
 4. ## Check the total bill amount. 
 
-* ### The total bill amount to be paid is displayed on the screen. 
+* ### The total bill amount payable is displayed on the screen. 
 
     ![Calculator Result](https://github.com/MamathaKarapanahalli/WritingExercises/blob/main/calculator%201.jpg)
 
