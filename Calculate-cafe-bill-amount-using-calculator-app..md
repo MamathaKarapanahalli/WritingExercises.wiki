@@ -18,7 +18,7 @@
 
 4. ## Check the total bill amount. 
 
-![Calculator Result](https://github.com/MamathaKarapanahalli/WritingExercises/blob/main/calculator1.jpg)
+![Calculator Result](https://github.com/MamathaKarapanahalli/WritingExercises/blob/main/calculator%201.jpg)
 
 * ### The total bill amount to be paid is displayed on the screen. 
 
